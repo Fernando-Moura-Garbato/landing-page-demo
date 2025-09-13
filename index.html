@@ -1,0 +1,112 @@
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzaria Delícia</title>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="./assets/icons/pizza.svg" alt="Ícone de pizza" width="50" height="50"/>
+            <h2>Pizzaria Delícia</h4>\
+        </div>
+        <nav>
+            <a href="#menu"><h4>Benefícios</h4></a>
+            <a href="#menu"><h4>Sabores</h4></a>
+            <a href="#menu"><h4>Depoimentos</h4></a>
+            <a href="#menu"><h4>Peça já</h4></a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>A pizza quentinha que chega até você!</h1>
+    </section>
+
+    <section class="client-choice">
+        <h2>Por que escolher a nossa pizza?</h2>
+        <div>
+            <span>
+                <img src="./assets/icons/pizza-red.svg" alt="Ícone de pizza" width="50" height="50"/>
+                <h3>Ingredientes frescos</h3>
+            </span>
+            <span>
+                <img src="./assets/icons/motorcycle.svg" alt="Ícone de motoboy" width="50" height="50"/>
+                <h3>Entrega rápida</h3>
+            </span>
+            <span>
+                <img src="./assets/icons/heart.svg" alt="Ícone coração" width="50" height="50"/>
+                <h3>Sabor inigualável</h3>
+            </span>
+        </div>
+    </section>
+    
+    <section class="flavors">
+        <h2>Nossos Sabores</h2>
+            <ul>
+                <li>Calabresa</li>
+                <li>Margherita</li>
+                <li>Frango com Catupiry</li>
+                <li>Portuguesa</li>
+                <li>Vegetariana</li>
+            </ul>
+    </section>
+
+    <section class="clients">
+        <h2>O que os nossos clientes dizem</h2>
+        <img src="assets/img/joao.jpg" id="cliente"/>
+        <p id="saying">"Entrega super rápida, recomendo demais!" - João</p>
+        <div>
+            <button id="anterior">Anterior</button>
+            <button id="proximo">Próximo</button>
+        </div>
+    </section>
+
+    <h2 class="order">Peça já a sua pizza!</h2>
+    <form action="obrigado.html" method="post" id="order" onsubmit="return validateForm()">
+
+        <input type="text" id="name" name="name" placeholder="Nome completo" required>
+
+        <input type="tel" id="phone" name="phone" placeholder="Telefone" required>
+
+        <input type="text" id="address" name="address" placeholder="Endereço de entrega" required>
+
+        <select id="flavor" name="flavor" required>
+            <option value="" disabled selected>Escolha o sabor</option>
+            <option value="calabresa">Calabresa</option>
+            <option value="margherita">Margherita</option>
+            <option value="frango-catupiry">Frango com Catupiry</option>
+            <option value="portuguesa">Portuguesa</option>
+            <option value="vegetariana">Vegetariana</option>
+        </select>
+
+        <h4>Forma de pagamento:</h4>
+        <div class="payment">
+            <input type="radio" id="money" name="payment" value="money" required>Dinheiro</input>
+            <input type="radio" id="money" name="payment" value="money" required>Cartão</input>
+            <input type="radio" id="money" name="payment" value="money" required>Pix</input>
+        </div>
+
+        <h4>Adicionais:</h4>
+        <div class="extras">
+            <input type="checkbox" id="stuffed-crust" name="stuffed-crust" value="stuffed-crust">Borda recheada</input>
+            <input type="checkbox" id="drink" name="drink" value="drink">Bebida</input>
+        </div>
+
+        <button type="submit">Enviar pedido</button>
+    </form>
+
+    <footer>
+        <p>Siga-nos nas redes sociais</p>
+        <div>
+            <a href="#"><img src="./assets/icons/instagram.svg" alt="Ícone do Instagram" width="30" height="30"/></a>
+            <a href="#"><img src="./assets/icons/facebook.svg" alt="Ícone do Facebook" width="30" height="30"/></a>
+            <a href="#"><img src="./assets/icons/whatsapp.svg" alt="Ícone do Whatsapp" width="30" height="30"/></a>
+        </div>
+        <p>© 2025 Pizzaria Delícia</p>
+    </footer>
+</body>
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+<script src="./js/carousel.js" defer></script>
+<script src="./js/form-validate.js" defer></script>
+</html>
